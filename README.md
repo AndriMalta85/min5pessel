@@ -1,1 +1,1 @@
-# web-min5pessel
+# min5pessel
